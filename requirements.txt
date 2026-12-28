@@ -1,0 +1,8 @@
+flask
+gunicorn
+requests
+python-dotenv
+aiohttp
+websockets
+PySocks
+certifi
